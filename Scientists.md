@@ -1,3 +1,4 @@
+* [John Cristy](https://www.nsstc.uah.edu/users/john.christy/)
 * [Judith Curry](https://judithcurry.com/)
 * [Roy Spencer](http://www.drroyspencer.com/)
 
