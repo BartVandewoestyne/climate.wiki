@@ -12,3 +12,7 @@
 ## The Netherlands
 * [Clintel](https://clintel.nl/)
 * [Climate Dialogue](http://www.climatedialogue.org/)
+
+# North America
+## Canada
+* [Friends of Science](https://friendsofscience.org/)
