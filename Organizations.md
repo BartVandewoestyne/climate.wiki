@@ -11,3 +11,4 @@
 
 ## The Netherlands
 * [Clintel](https://clintel.nl/)
+* [Climate Dialogue](http://www.climatedialogue.org/)
