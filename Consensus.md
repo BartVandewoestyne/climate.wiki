@@ -6,3 +6,4 @@
 * [97 Articles Refuting The "97% Consensus"](http://www.populartechnology.net/2014/12/97-articles-refuting-97-consensus.html) (December 19, 2014)
 
 # Presentations
+* [The Myth of the 97% Consensus](https://youtu.be/hJujb-VnaCM) (April 13, 2017)
