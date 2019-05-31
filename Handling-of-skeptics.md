@@ -1,5 +1,6 @@
 # People who left themselves
 * [Judith Curry](https://en.wikipedia.org/wiki/Judith_Curry) left academe because of what she calls the poisonous nature of the scientific discussion around human-caused global warming.
+* [Patrick Moore](https://en.wikipedia.org/wiki/Patrick_Moore_(consultant)) left as president of Greenpeace Canada.
 
 # People who had to leave
 * [Philippe Verdier](https://fr.wikipedia.org/wiki/Philippe_Verdier) got fired by France 2.
