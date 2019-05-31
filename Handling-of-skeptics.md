@@ -1,0 +1,8 @@
+# People who left themselves
+* [Judith Curry](https://en.wikipedia.org/wiki/Judith_Curry) left academe because of what she calls the poisonous nature of the scientific discussion around human-caused global warming.
+
+# People who had to leave
+* [Philippe Verdier](https://fr.wikipedia.org/wiki/Philippe_Verdier) got fired by France 2.
+
+# People being heavily criticized or punished for having an opinion
+* [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.
