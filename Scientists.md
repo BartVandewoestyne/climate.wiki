@@ -1,0 +1,1 @@
+* Judith Curry: https://judithcurry.com/
