@@ -1,5 +1,6 @@
 # Scientific publications
-* [Quantifying the consensus on anthropogenic global warming in the scientific literature](http://iopscience.iop.org/1748-9326/8/2/024024/article) (May 15, 2013)
+* [Climate Consensus and ‘Misinformation’: A Rejoinder to Agnotology, Scientific Consensus, and the Teaching and Learning of Climate Change](https://doi.org/10.1007/s11191-013-9647-9) (April, 2015)
+* [Quantifying the consensus on anthropogenic global warming in the scientific literature](https://doi.org/10.1088/1748-9326/8/2/024024) (May 15, 2013)
 
 # Articles in the media
 * ['97% Of Climate Scientists Agree' Is 100% Wrong](https://www.forbes.com/sites/alexepstein/2015/01/06/97-of-climate-scientists-agree-is-100-wrong) (January 6, 2015)
