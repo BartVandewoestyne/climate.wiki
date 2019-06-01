@@ -1,0 +1,1 @@
+* [Rethinking climate refugees and climate conflict: Rhetoric, reality and the politics of policy discourse](https://doi.org/10.1002/jid.1676) (February 23, 2010)
