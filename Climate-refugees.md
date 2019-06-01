@@ -1,2 +1,3 @@
 * [Climate Barbarians at the Gate? A critique of apocalyptic narratives on ‘climate refugees’](https://doi.org/10.1016/j.geoforum.2012.09.009) (March, 2013)
+* [‘Climate Refugees’ as Dawning Catastrophe? A Critique of the Dominant Quest for Numbers](https://link.springer.com/chapter/10.1007/978-3-642-28626-1_16) (March 20, 2012)
 * [Rethinking climate refugees and climate conflict: Rhetoric, reality and the politics of policy discourse](https://doi.org/10.1002/jid.1676) (February 23, 2010)
