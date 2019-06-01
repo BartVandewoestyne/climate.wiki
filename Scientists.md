@@ -5,4 +5,6 @@
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen)
 * [Spencer, Roy](http://www.drroyspencer.com/)
 
-More can be found in Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming).
+More can be found at:
+* Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming)
+* Skeptical Science's ['Climate misinformation by source' scientists](https://skepticalscience.com/misinformers.php)
