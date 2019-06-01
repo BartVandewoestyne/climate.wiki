@@ -1,7 +1,7 @@
 # Scientific publications
 * [Comment on ‘Quantifying the consensus on anthropogenic global warming in the scientific literature’](https://doi.org/10.1088/1748-9326/11/4/048001) (April 13, 2016)
-
 * [Climate Consensus and ‘Misinformation’: A Rejoinder to Agnotology, Scientific Consensus, and the Teaching and Learning of Climate Change](https://doi.org/10.1007/s11191-013-9647-9) (April, 2015)
+* [Comment on 'Quantifying the consensus on anthropogenic global warming in the scientific literature'](http://dx.doi.org/10.1088/1748-9326/10/3/039001) (March 19, 2015)
 * [Quantifying the consensus on anthropogenic global warming in the literature: Rejoinder](https://doi.org/10.1016/j.enpol.2014.06.003) (October, 2014)
 * [Quantifying the consensus on anthropogenic global warming in the literature: A re-analysis](https://doi.org/10.1016/j.enpol.2014.04.045) (October, 2014)
 * [Quantifying the consensus on anthropogenic global warming in the scientific literature](https://doi.org/10.1088/1748-9326/8/2/024024) (May 15, 2013)
