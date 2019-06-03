@@ -4,6 +4,8 @@
 
 # People who had to leave
 * [Philippe Verdier](https://fr.wikipedia.org/wiki/Philippe_Verdier) got fired by France 2.
+* [Peter Ridd](https://www.researchgate.net/profile/Peter_Ridd) got fired by his university:
+  * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd
 
 # People being heavily criticized or punished for having an opinion
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.
