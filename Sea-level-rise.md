@@ -1,0 +1,1 @@
+* [Remote sensing of unhelpful resilience to sea level rise caused by mangrove expansion: A case study of islands in Florida Bay, USA](https://doi.org/10.1016/j.ecolind.2018.09.063) ("despite rising sea levels, these low-lying islands significantly increased in area")
