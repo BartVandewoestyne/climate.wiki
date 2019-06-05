@@ -1,0 +1,1 @@
+* [Climate Scientists Astounded…No Arctic Ice Loss In 13 Years… Early June Arctic Ice Growing!](https://notrickszone.com/2019/06/04/climate-scientists-astounded-no-arctic-ice-loss-in-13-years-early-june-arctic-ice-growing/) (June 4, 2019)
