@@ -1,5 +1,5 @@
 * [Ball, Tim](https://drtimball.ca/)
-* [Cristy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)
+* [Christy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)
 * [Curry, Judith](https://judithcurry.com/) (climatologist)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)
