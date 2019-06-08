@@ -1,0 +1,1 @@
+* [Workshop on Climate Change and Disaster Losses](https://sciencepolicy.colorado.edu/research_areas/sparc/research/projects/extreme_events/munich_workshop/ccdl_workshop_brochure.pdf) (May 25-26, 2006)
