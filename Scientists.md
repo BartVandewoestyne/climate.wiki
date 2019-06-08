@@ -4,7 +4,7 @@
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
-* [Spencer, Roy](http://www.drroyspencer.com/) (meteorologist)
+* [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)
 
 More can be found at:
 * Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming)
