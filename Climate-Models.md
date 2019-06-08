@@ -5,7 +5,7 @@
 There are some more at the [Community Surface Dynamics Modeling System (CSDMS) wiki](https://csdms.colorado.edu/wiki/Climate_models) of the University of Colorado Boulder.
 
 # Scientific publications
-* [New Study Shows Climate Models Not Even Close To Be Useful For Policymaking. “Precipitation Remains The Achilles’ Heel “](https://notrickszone.com/2019/06/08/new-study-shows-climate-models-not-even-close-to-be-useful-for-policymaking-precipitation-remains-the-achilles-heel/)
+* [New Study Shows Climate Models Not Even Close To Be Useful For Policymaking. “Precipitation Remains The Achilles’ Heel “](https://notrickszone.com/2019/06/08/new-study-shows-climate-models-not-even-close-to-be-useful-for-policymaking-precipitation-remains-the-achilles-heel/) (May 27, 2019)
 
 # Other publications
 * [The Tropical Skies: Falsifying climate alarm](https://www.thegwpf.org/climate-models-have-been-predicting-too-much-warming/) (May 23, 2019)
