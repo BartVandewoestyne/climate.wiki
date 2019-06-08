@@ -6,6 +6,7 @@ There are some more at the [Community Surface Dynamics Modeling System (CSDMS) w
 
 # Scientific publications
 * [New Study Shows Climate Models Not Even Close To Be Useful For Policymaking. “Precipitation Remains The Achilles’ Heel “](https://notrickszone.com/2019/06/08/new-study-shows-climate-models-not-even-close-to-be-useful-for-policymaking-precipitation-remains-the-achilles-heel/) (May 27, 2019)
+* [Why models run hot: results from an irreducibly simple climate model](https://doi.org/10.1007/s11434-014-0699-2) (January, 2015)
 
 # Other publications
 * [The Tropical Skies: Falsifying climate alarm](https://www.thegwpf.org/climate-models-have-been-predicting-too-much-warming/) (May 23, 2019)
