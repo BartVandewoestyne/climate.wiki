@@ -3,4 +3,4 @@
 
 # Popular science
 * [De Staat van het Klimaat](https://www.destaatvanhet-klimaat.nl/) (2011)
-* [The Climate Fix: What Scientists and Politicians Won't Tell You About Global Warming](https://www.amazon.com/Climate-Fix-Scientists-Politicians-Warming/dp/B005CDTWBS)
+* [The Climate Fix: What Scientists and Politicians Won't Tell You About Global Warming](https://www.amazon.com/Climate-Fix-Scientists-Politicians-Warming/dp/B005CDTWBS) (2010)
