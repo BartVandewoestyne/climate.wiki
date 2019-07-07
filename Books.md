@@ -3,7 +3,7 @@
 
 # Popular science
 * [Warme aarde, koel hoofd](https://www.atlascontact.nl/boek/warme-aarde-koel-hoofd/) (2019)
-* [The Rightful Place of Science: Disasters & Climate Change](https://cspo.org/publication/the-rightful-place-of-science-disasters-and-climate-change/) Roger Pielke Jr. (2018)
+* [The Rightful Place of Science: Disasters & Climate Change](https://cspo.org/publication/the-rightful-place-of-science-disasters-and-climate-change/) (2018)
 * [De Staat van het Klimaat](https://www.destaatvanhet-klimaat.nl/) (2011)
 * [The Climate Fix: What Scientists and Politicians Won't Tell You About Global Warming](https://www.amazon.com/Climate-Fix-Scientists-Politicians-Warming/dp/B005CDTWBS) (2010)
 * [The Real Global Warming Disaster](https://en.wikipedia.org/wiki/The_Real_Global_Warming_Disaster)(2009)
