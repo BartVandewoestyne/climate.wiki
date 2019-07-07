@@ -2,7 +2,8 @@
 * [Evidence-Based Climate Science - Data Opposing CO2 Emissions as the Primary Source of Global Warming](https://www.sciencedirect.com/book/9780128045886/evidence-based-climate-science) (2nd Edition, 2016)
 
 # Popular science
-* [Disasters and Climate Change] Roger Pielke
 * [Warme aarde, koel hoofd](https://www.atlascontact.nl/boek/warme-aarde-koel-hoofd/) (2019)
+* [The Rightful Place of Science: Disasters & Climate Change](https://cspo.org/publication/the-rightful-place-of-science-disasters-and-climate-change/) Roger Pielke Jr. (2018)
 * [De Staat van het Klimaat](https://www.destaatvanhet-klimaat.nl/) (2011)
 * [The Climate Fix: What Scientists and Politicians Won't Tell You About Global Warming](https://www.amazon.com/Climate-Fix-Scientists-Politicians-Warming/dp/B005CDTWBS) (2010)
+* [The Real Global Warming Disaster](https://en.wikipedia.org/wiki/The_Real_Global_Warming_Disaster)(2009)
