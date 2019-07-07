@@ -4,3 +4,4 @@
 
 # Personal
 * [Klimaatgek](https://klimaatgek.nl/wordpress/) (Rob de Vos)
+* [Climate Change Debate Education](https://ccdedu.blogspot.com/) (David Wojick)
