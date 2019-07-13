@@ -2,6 +2,7 @@
 * [Christy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)
 * [Curry, Judith](https://judithcurry.com/) (climatologist)  
   [Slightly Sophisticated E72 - Dr. Judith Curry](https://youtu.be/myj4PRRyse8) (June 21, 2019)
+  [Marijn Poels Online - Judith Curry](https://youtu.be/pJFgg0oK6Qk) (May 21, 2019)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
