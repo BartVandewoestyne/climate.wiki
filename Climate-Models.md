@@ -16,3 +16,4 @@ There are some more at the [Community Surface Dynamics Modeling System (CSDMS) w
 # Videos
 * [Waarom is het zo moeilijk om de klimaatveranderingen te voorspellen?](https://youtu.be/YiXH2m_vfdw) (November 26, 2018)
 * [The truth about global warming](https://youtu.be/fA5sGtj7QKQ) (October 21, 2018)
+* [Can Climate Models Predict Climate Change](https://www.prageru.com/video/can-climate-models-predict-climate-change/) (published February 4, 2018)
