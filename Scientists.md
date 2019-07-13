@@ -10,6 +10,7 @@
   * [Climate Science and the Uncertinty Monster](https://www.ihmc.us/lectures/20151119/) (November 19, 2015)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)  
+  * [GWPF talk](https://youtu.be/3LciUXmdg9E) (published on May 24, 2019)
   * [CBN TV interview](https://youtu.be/srVeSmXFX-w) (published on December 7, 2014)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
 * [Moore, Patrick](http://ecosense.me/) (ecologist)  
