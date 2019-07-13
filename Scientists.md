@@ -4,6 +4,8 @@
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
+* [Moore, Patrick](http://ecosense.me/)(ecologist) 
+  [The Power of Truth](https://youtu.be/UWahKIG4BE4)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
 * [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)
