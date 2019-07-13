@@ -13,8 +13,9 @@
   [The Power of Truth](https://youtu.be/UWahKIG4BE4) (February 8, 2019)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
-* [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)  
-  [Senate Environment and Public Works committee hearing](https://youtu.be/Qzf6z-oHP8U) (July 22, 2008)
+* [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)   
+  * [What Do We Really Know About Global Warming](https://youtu.be/ExgKJpJyDXQ) (July 9, 2014)
+  * [Senate Environment and Public Works committee hearing](https://youtu.be/Qzf6z-oHP8U) (July 22, 2008) 
 
 More can be found at:
 * Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming)
