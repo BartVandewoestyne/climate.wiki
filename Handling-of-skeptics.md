@@ -10,5 +10,5 @@
 
 # People being heavily criticized or punished for having an opinion
 * [Aksel Winn-Nielsen](), former director of the U.N.'s World Meteorological Organization, was tarred by Bert Bolin, first head of the IPCC, as a tool of the coal industry for questioning climate alarmism.
-* [Alfonso Sutera en Antonio Speranza]()
+* [Alfonso Sutera](https://www.sif.it/riviste/sif/sag/ricordo/sutera) and [Antonio Speranza](http://www.cinfai.it/wp-content/uploads/2015/03/Antonio-Speranza.pdf) disappeared from the debate in 1991, apparently losing climate-research funding for raising questions.
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.
