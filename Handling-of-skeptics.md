@@ -3,6 +3,7 @@
 * [Patrick Moore](https://en.wikipedia.org/wiki/Patrick_Moore_(consultant)) left as president of Greenpeace Canada.
 
 # People who had to leave
+* [Hendrik (Henk) Tennekes](https://en.wikipedia.org/wiki/Hendrik_Tennekes) had to leave as director of research at the Royal Dutch Meteorological Institute due to his skepticism over climate change.
 * [Philippe Verdier](https://fr.wikipedia.org/wiki/Philippe_Verdier) got fired by France 2.
 * [Peter Ridd](https://www.researchgate.net/profile/Peter_Ridd) got fired by his university:
   * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd
