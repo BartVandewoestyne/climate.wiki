@@ -1,4 +1,4 @@
-* [Ball, Tim](https://drtimball.ca/)
+* [Ball, Tim](https://drtimball.ca/) (retired professor, PhD in Geography with a specific focus on historical climatology)
 * [Christy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)  
   * [The Science and Politics of Climate Change](https://youtu.be/EvO7bBuTRno) (October, 2015)
   * [Testimony at House Natural Resources Committee](https://youtu.be/xPYhDGMFgE4) (May 13, 2015)
