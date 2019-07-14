@@ -9,4 +9,6 @@
   * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd
 
 # People being heavily criticized or punished for having an opinion
+* [Aksel Winn-Nielsen](), former director of the U.N.'s World Meteorological Organization, was tarred by Bert Bolin, first head of the IPCC, as a tool of the coal industry for questioning climate alarmism.
+* [Alfonso Sutera en Antonio Speranza]()
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.
