@@ -10,7 +10,7 @@
   * [Climate Science and the Uncertinty Monster](https://www.ihmc.us/lectures/20151119/) (November 19, 2015)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist, Princeton University)  
   * [Conversations That Matter - William Happer](https://youtu.be/U-9UlF8hkhs) (July 27, 2015)
-* [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist)  
+* [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist, MIT and ex-IPCC)  
   * [GWPF Lecture - Global Warming For The Two Cultures](https://youtu.be/X2q9BT2LIUA) (October 8, 2018)
   * [CBN TV interview](https://youtu.be/srVeSmXFX-w) (published on December 7, 2014)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
