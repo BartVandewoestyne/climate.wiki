@@ -2,6 +2,7 @@
 * [Evidence-Based Climate Science - Data Opposing CO2 Emissions as the Primary Source of Global Warming](https://www.sciencedirect.com/book/9780128045886/evidence-based-climate-science) (2nd Edition, 2016)
 
 # Popular science
+* [De invloed van de mens en de kosmos op ons klimaat](https://www.conferent.nl/portfolio_item/de-invloed-van-de-mens-en-de-kosmos-op-ons-klimaat/) (2019)
 * [Warme aarde, koel hoofd](https://www.atlascontact.nl/boek/warme-aarde-koel-hoofd/) (2019)
 * [The Rightful Place of Science: Disasters & Climate Change](https://cspo.org/publication/the-rightful-place-of-science-disasters-and-climate-change/) (2018)
 * [De Staat van het Klimaat](https://www.destaatvanhet-klimaat.nl/) (2011)
