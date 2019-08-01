@@ -1,6 +1,7 @@
 # Climate model list
 * [Apache Open Climate Workbench](https://climate.apache.org/)
 * [Isca](https://execlim.github.io/IscaWebsite/)
+* [Modèle Atmosphérique Régional](http://mar.cnrs.fr/)
 
 There are some more at the [Community Surface Dynamics Modeling System (CSDMS) wiki](https://csdms.colorado.edu/wiki/Climate_models) of the University of Colorado Boulder.
 
