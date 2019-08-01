@@ -12,6 +12,7 @@
   * [Congressional testimony](https://youtu.be/l3rw0aHUVH4) (February 6, 2019)  
   * [Climate Science and the Uncertinty Monster](https://www.ihmc.us/lectures/20151119/) (November 19, 2015)  
 * [Easterbrook, Don](http://myweb.wwu.edu/dbunny/) (Professor Emeritus of Geology at Western Washington University)
+* [Furfari, Samuele](https://www.linkedin.com/in/samuelefurfari/) (Professor at the Free University of Brussels)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist, Princeton University)  
   * [Conversations That Matter - William Happer](https://youtu.be/U-9UlF8hkhs) (July 27, 2015)
 * [Koonin, Steven E.](https://cusp.nyu.edu/profiles/steve-koonin/) (theoretical physicist, PhD from MIT)
