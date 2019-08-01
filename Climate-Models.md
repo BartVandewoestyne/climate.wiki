@@ -1,5 +1,6 @@
 # Climate model list
 * [Apache Open Climate Workbench](https://climate.apache.org/)
+* [HARMONIE](https://www.smhi.se/en/research/research-departments/climate-research-rossby-centre2-552/harmonie-1.135580)
 * [Isca](https://execlim.github.io/IscaWebsite/)
 * [Modèle Atmosphérique Régional](http://mar.cnrs.fr/) (MAR) (also has a [GitLab page](https://gitlab.com/Mar-Group))
 
