@@ -19,6 +19,8 @@
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist, MIT and ex-IPCC)  
   * [GWPF Lecture - Global Warming For The Two Cultures](https://youtu.be/X2q9BT2LIUA) (October 8, 2018)
   * [CBN TV interview](https://youtu.be/srVeSmXFX-w) (published on December 7, 2014)
+* [Masson, Henri]() (Professor (Emeritus), University of Antwerpen)
+  * [Komplexität, Kausalität und die Dynamik innerhalb von Klimasystemen](https://youtu.be/dwfyT38ZVag) (November 23, 2018)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
 * [Moore, Patrick](http://ecosense.me/) (ecologist)  
   * [The Power of Truth](https://youtu.be/UWahKIG4BE4) (February 8, 2019)
