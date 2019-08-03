@@ -1,6 +1,6 @@
 * [Ball, Tim](https://drtimball.ca/) (retired professor, PhD in Geography with a specific focus on historical climatology)
 * [Christy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)
-  * [Putting Climate Change Claims to the Test](https://youtu.be/I8hdE3eZ6vs) (May 8th, 2019?)  
+  * [Putting Climate Change Claims to the Test](https://youtu.be/I8hdE3eZ6vs) (May 6th, 2019)  
   * [The Science and Politics of Climate Change](https://youtu.be/EvO7bBuTRno) (October, 2015)
   * [Testimony at House Natural Resources Committee](https://youtu.be/xPYhDGMFgE4) (May 13, 2015)
 * [Crockford, Susan](https://susancrockford.com/) (zoologist)
