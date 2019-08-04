@@ -1,5 +1,5 @@
 * [Climate debate, Charleston, West Virginia](https://youtu.be/pVXHaSqpsVg) between Dr. Michael Mann, Dr. David Titley, Dr. Patrick Moore and Dr. Judith Curry (June 12, 2018)
-* [Twistgesprek Klimaatverandering](https://www.pbl.nl/videos/twistgesprek-klimaatverandering) (March 12, 2018)
+* [Twistgesprek: Klimaatverandering](https://sggroningen.nl/evenement/twistgesprek-klimaatverandering) (March 12, 2018)
 * [Debate: Global Warming](https://youtu.be/sZsnAdGaxkY) Krauss, Schrag, Molina vs Lindzen, Lowson, Happer (CDI 2017)
 * [Climate Science: Assumptions, Policy Implications, and the Scientific Method](https://youtu.be/_3_sHu34imQ) (March 29, 2017)
 * [Climate change: Fact or fiction?](https://youtu.be/RAbELlpAxe8), Al Jazeera English - Head to Head (May 16, 2016)
