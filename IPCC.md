@@ -1,0 +1,1 @@
+* John Cristy: "" ([Putting Climate Change Claims to the Test](https://youtu.be/I8hdE3eZ6vs), May 6th, 2019)
