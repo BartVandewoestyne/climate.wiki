@@ -7,6 +7,7 @@
 * [Crok, Marcel](https://www.destaatvanhet-klimaat.nl/) (chemist, science journalist, former expert reviewer IPCC)
   * [Climate cannot be experimented on](https://youtu.be/TIIl3CNhsBw) (December 14, 2018)
   * [Hoezo, 5 voor 12?](https://youtu.be/aXvSc8b3dJw) (November 16, 2015)
+  * [De staat van het klimaat](https://youtu.be/HDJqDMMJGMk) (November 2, 2011)
 * [Curry, Judith](https://judithcurry.com/) (climatologist)  
   * [Slightly Sophisticated E72 - Dr. Judith Curry](https://youtu.be/myj4PRRyse8) (June 21, 2019)  
   * [Marijn Poels Online - Judith Curry](https://youtu.be/pJFgg0oK6Qk) (May 21, 2019)  
