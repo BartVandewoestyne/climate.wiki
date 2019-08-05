@@ -5,5 +5,5 @@
 * [Climate Science: Assumptions, Policy Implications, and the Scientific Method](https://youtu.be/_3_sHu34imQ) (March 29, 2017)
 * [Climate change: Fact or fiction?](https://youtu.be/RAbELlpAxe8), Al Jazeera English - Head to Head (May 16, 2016)
 * [Scott Denning vs. Roy Spencer](http://www.climatescienceinternational.org/index.php?option=com_content&view=article&id=514) (July 7, 2011)
-* Klimaatdebat Buitenhof (published on YouTube on November 21, 2008)
+* Klimaatdebat Buitenhof (published on YouTube on November 21, 2008)  
   [Deel 1](https://youtu.be/DYuDPWGnboQ), [Deel 2](https://youtu.be/59-NSHO4VSI) 
