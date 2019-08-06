@@ -32,6 +32,7 @@
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
 * [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)   
+  * [Roy Spencer - ICCC13 (Panel 1: Scientific Observations)](https://youtu.be/X1BAhfjH4g4) (July 25, 2019)
   * [What Do We Really Know About Global Warming](https://youtu.be/ExgKJpJyDXQ) (July 9, 2014)
   * [Senate Environment and Public Works committee hearing](https://youtu.be/Qzf6z-oHP8U) (July 22, 2008) 
 
