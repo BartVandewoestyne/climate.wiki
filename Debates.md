@@ -9,4 +9,5 @@
 * [Climate I: Is The Debate Over?](https://youtu.be/gJwayalLpYY) (Published on YouTube on March 11, 2010)  
   Hadi Dowlatabadi vs. Richard Lindzen
 * Klimaatdebat Buitenhof (published on YouTube on November 21, 2008)  
+  Pieter van Geel vs Hans Labohm  
   [Deel 1](https://youtu.be/DYuDPWGnboQ), [Deel 2](https://youtu.be/59-NSHO4VSI) 
