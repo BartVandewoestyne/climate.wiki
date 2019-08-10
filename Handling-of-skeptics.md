@@ -6,7 +6,8 @@
 * [Hendrik (Henk) Tennekes](https://en.wikipedia.org/wiki/Hendrik_Tennekes) had to leave as director of research at the Royal Dutch Meteorological Institute due to his skepticism over climate change.
 * [Philippe Verdier](https://fr.wikipedia.org/wiki/Philippe_Verdier) got fired by France 2.
 * [Peter Ridd](https://www.researchgate.net/profile/Peter_Ridd) got fired by his university:
-  * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd
+  * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd  
+  * [Peter Ridd's Fight for Freedom of Speech on Climate Change](https://youtu.be/QbKa015q4cI) (March 18, 2019)
 
 # People being heavily criticized or punished for having an opinion
 * [Aksel Winn-Nielsen](), former director of the U.N.'s World Meteorological Organization, was tarred by Bert Bolin, first head of the IPCC, as a tool of the coal industry for questioning climate alarmism.
