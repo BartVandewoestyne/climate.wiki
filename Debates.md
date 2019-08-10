@@ -1,4 +1,5 @@
-* [Climate debate, Charleston, West Virginia](https://youtu.be/pVXHaSqpsVg) between Dr. Michael Mann, Dr. David Titley, Dr. Patrick Moore and Dr. Judith Curry (June 12, 2018)
+* [Climate debate, Charleston, West Virginia](https://youtu.be/pVXHaSqpsVg) (June 12, 2018)  
+  Michael Mann and David Titley vs Patrick Moore and Judith Curry 
 * [Twistgesprek: Klimaatverandering](https://sggroningen.nl/evenement/twistgesprek-klimaatverandering) (March 12, 2018)  
   Marcel Crok vs. Bart Strengers
 * [Debate: Global Warming](https://youtu.be/sZsnAdGaxkY) (CDI 2017)  
