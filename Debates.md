@@ -2,7 +2,8 @@
 * [Twistgesprek: Klimaatverandering](https://sggroningen.nl/evenement/twistgesprek-klimaatverandering) (March 12, 2018)
 * [Debate: Global Warming](https://youtu.be/sZsnAdGaxkY) Krauss, Schrag, Molina vs Lindzen, Lowson, Happer (CDI 2017)
 * [Het klimaat tussen hoop en vrees](https://www.rtlz.nl/tv/laatste-videos/video/3756366/het-klimaat-tussen-hoop-en-vrees) (December 6, 2017)
-* [Climate Science: Assumptions, Policy Implications, and the Scientific Method](https://youtu.be/_3_sHu34imQ) (March 29, 2017)
+* [Climate Science: Assumptions, Policy Implications, and the Scientific Method](https://youtu.be/_3_sHu34imQ) (March 29, 2017)  
+  Judith Curry, John Christy, Michael Mann, Roger Pielke Jr.
 * [Climate change: Fact or fiction?](https://youtu.be/RAbELlpAxe8), Al Jazeera English - Head to Head (May 16, 2016)  
   Richard Lindzen
 * [Scott Denning vs. Roy Spencer](http://www.climatescienceinternational.org/index.php?option=com_content&view=article&id=514) (July 7, 2011)
