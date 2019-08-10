@@ -32,6 +32,8 @@
   * [Why I Left Greenpeace](https://youtu.be/BpBnJq19R60) (published on YouTube on July 27, 2015)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
+* [Ridd, Peter](https://www.linkedin.com/in/peter-ridd-5ba3a98/) (marine physicist)
+  * [Sacked for speaking out about Climate Change](https://youtu.be/M7j75L38PlI) (September 28, 2018)
 * [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)   
   * [Roy Spencer - ICCC13 (Panel 1: Scientific Observations)](https://youtu.be/X1BAhfjH4g4) (July 25, 2019)
   * [What Do We Really Know About Global Warming](https://youtu.be/ExgKJpJyDXQ) (July 9, 2014)
