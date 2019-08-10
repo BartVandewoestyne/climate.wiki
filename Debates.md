@@ -1,6 +1,7 @@
 * [Climate debate, Charleston, West Virginia](https://youtu.be/pVXHaSqpsVg) between Dr. Michael Mann, Dr. David Titley, Dr. Patrick Moore and Dr. Judith Curry (June 12, 2018)
 * [Twistgesprek: Klimaatverandering](https://sggroningen.nl/evenement/twistgesprek-klimaatverandering) (March 12, 2018)
-* [Debate: Global Warming](https://youtu.be/sZsnAdGaxkY) Krauss, Schrag, Molina vs Lindzen, Lowson, Happer (CDI 2017)
+* [Debate: Global Warming](https://youtu.be/sZsnAdGaxkY) (CDI 2017)  
+  Krauss, Schrag, Molina vs Lindzen, Lowson, Happer
 * [Het klimaat tussen hoop en vrees](https://www.rtlz.nl/tv/laatste-videos/video/3756366/het-klimaat-tussen-hoop-en-vrees) (December 6, 2017)  
   Bart Strengers vs. Marcel Crok
 * [Climate Science: Assumptions, Policy Implications, and the Scientific Method](https://youtu.be/_3_sHu34imQ) (March 29, 2017)  
