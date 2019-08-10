@@ -29,6 +29,7 @@
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
 * [Moore, Patrick](http://ecosense.me/) (ecologist)  
   * [The Power of Truth](https://youtu.be/UWahKIG4BE4) (February 8, 2019)
+  * [Why I Left Greenpeace](https://youtu.be/BpBnJq19R60) (published on YouTube on July 27, 2015)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
 * [Spencer, Roy](http://www.drroyspencer.com/) (climatologist, former NASA scientist)   
