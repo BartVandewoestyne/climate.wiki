@@ -28,6 +28,7 @@
 * [Masson, Henri]() (Professor (Emeritus), University of Antwerpen)
   * [Komplexität, Kausalität und die Dynamik innerhalb von Klimasystemen](https://youtu.be/dwfyT38ZVag) (November 23, 2018)
 * [Michaels, Patrick J.](https://www.cato.org/people/patrick-michaels) (climatologist)
+  * [Cato's Patrick Michaels assesses current state of climate debate](https://youtu.be/VEhvOmwkCpI) (October 26, 2017)
 * [Moore, Patrick](http://ecosense.me/) (ecologist)  
   * [The Power of Truth](https://youtu.be/UWahKIG4BE4) (February 8, 2019)
   * [Why I Left Greenpeace](https://youtu.be/BpBnJq19R60) (published on YouTube on July 27, 2015)
