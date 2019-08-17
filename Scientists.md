@@ -6,6 +6,7 @@
 * [Crockford, Susan](https://susancrockford.com/) (zoologist)
 * [Crok, Marcel](https://www.destaatvanhet-klimaat.nl/) (chemist, science journalist, former expert reviewer IPCC)
   * [Climate cannot be experimented on](https://youtu.be/TIIl3CNhsBw) (December 14, 2018)
+  * [Café Weltschmerz - Ton Lankreijer interviewt Marcel Crok; Is het klimaat handel?](https://www.cafeweltschmerz.nl/ton-lankreijer-interviewt-marcel-crok-is-het-klimaat-handel/) (May 19, 2016)
   * [Hoezo, 5 voor 12?](https://youtu.be/aXvSc8b3dJw) (November 16, 2015)
   * [Weg met MVO - Peta Pronk in gesprek met Marcel Crok](https://youtu.be/A2U7dHF0PdI) (Published on YouTube on September 2, 2014)
   * [De staat van het klimaat](https://youtu.be/HDJqDMMJGMk) (November 2, 2011)
