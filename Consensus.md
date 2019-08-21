@@ -6,6 +6,8 @@
 * [Quantifying the consensus on anthropogenic global warming in the literature: A re-analysis](https://doi.org/10.1016/j.enpol.2014.04.045) (October, 2014)
 * [Climate change: no consensus on consensus](http://dx.doi.org/10.1079/PAVSNNR20138001) (September, 2013) (draft available [here](https://judithcurry.com/2012/10/28/climate-change-no-consensus-on-consensus/))
 * [Quantifying the consensus on anthropogenic global warming in the scientific literature](https://doi.org/10.1088/1748-9326/8/2/024024) (May 15, 2013)
+* [The Limits of Consensus](https://science.sciencemag.org/content/317/5844/1505) (September 14, 2007)  
+  Full text available [here](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.643.1022&rep=rep1&type=pdf).
 
 # Articles in the media
 * [CLIMA, UNA PETIZIONE CONTROCORRENTE](http://www.opinione.it/cultura/2019/06/19/redazione_riscaldamento-globale-antropico-clima-inquinamento-uberto-crescenti-antonino-zichichi) (June 19, 2019)
