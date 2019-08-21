@@ -4,7 +4,7 @@
 * [Comment on 'Quantifying the consensus on anthropogenic global warming in the scientific literature'](http://dx.doi.org/10.1088/1748-9326/10/3/039001) (March 19, 2015)
 * [Quantifying the consensus on anthropogenic global warming in the literature: Rejoinder](https://doi.org/10.1016/j.enpol.2014.06.003) (October, 2014)
 * [Quantifying the consensus on anthropogenic global warming in the literature: A re-analysis](https://doi.org/10.1016/j.enpol.2014.04.045) (October, 2014)
-* [Climate change: no consensus on consensus](https://judithcurry.com/2012/10/28/climate-change-no-consensus-on-consensus/) (September, 2013)
+* [Climate change: no consensus on consensus](http://dx.doi.org/10.1079/PAVSNNR20138001) (September, 2013) (draft available [here](https://judithcurry.com/2012/10/28/climate-change-no-consensus-on-consensus/))
 * [Quantifying the consensus on anthropogenic global warming in the scientific literature](https://doi.org/10.1088/1748-9326/8/2/024024) (May 15, 2013)
 
 # Articles in the media
