@@ -2,6 +2,8 @@
 * [Apache Open Climate Workbench](https://climate.apache.org/)
 * [HARMONIE](https://www.smhi.se/en/research/research-departments/climate-research-rossby-centre2-552/harmonie-1.135580)
 * [Isca](https://execlim.github.io/IscaWebsite/)
+## Regional Climate Modelling
+* [The HIRHAM Regional Climate Model](https://orbit.dtu.dk/en/publications/the-hirham-regional-climate-model-version-5-beta(1fc11ce7-0e59-4179-8ecc-e9233f2bbe4b).html) (HIRHAM)
 * [Modèle Atmosphérique Régional](http://mar.cnrs.fr/) (MAR) (also has a [GitLab page](https://gitlab.com/Mar-Group))
 
 There are some more at the [Community Surface Dynamics Modeling System (CSDMS) wiki](https://csdms.colorado.edu/wiki/Climate_models) of the University of Colorado Boulder.
