@@ -16,3 +16,6 @@
 
 # Presentations
 * [The Myth of the 97% Consensus](https://youtu.be/hJujb-VnaCM) (April 13, 2017)
+
+# Interviews
+* [Nils-Axel Mörner](https://youtu.be/8xKWtVMGW18?t=696) (June 18, 2019)
