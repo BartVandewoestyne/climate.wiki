@@ -17,7 +17,7 @@
 * [Dr. Rex Fleming](http://rexfleming.com/) (formerly worked at NOAA)
 
 # Difficulties to get through peer review
-* [Judith Curry] once got the following [reviewer comment](https://judithcurry.com/2019/08/22/climate-change-whats-the-worst-case/) after submitting a paper:  
+* Judith Curry once got the following [reviewer comment](https://judithcurry.com/2019/08/22/climate-change-whats-the-worst-case/) after submitting a paper:  
   "Overall, there is the danger that the paper is used by unscrupulous people to create confusion or to discredit climate or sea-level science. Hence, I suggest that the author reconsiders the essence of its contribution to the scientific debate on climate and sea-level science."
 
 # Other
