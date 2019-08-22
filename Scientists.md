@@ -33,7 +33,7 @@
 * [Moore, Patrick](http://ecosense.me/) (ecologist)  
   * [The Power of Truth](https://youtu.be/UWahKIG4BE4) (February 8, 2019)
   * [Why I Left Greenpeace](https://youtu.be/BpBnJq19R60) (published on YouTube on July 27, 2015)
-* [Mörner, Nils-Axel](https://en.wikipedia.org/wiki/Nils-Axel_M%C3%B6rner#Involvement_with_Copernicus_Publications) (oceanographer)
+* [Mörner, Nils-Axel](https://en.wikipedia.org/wiki/Nils-Axel_M%C3%B6rner#Involvement_with_Copernicus_Publications) (oceanographer, ex-IPCC)
 * [Pielke, Roger A.](https://en.wikipedia.org/wiki/Roger_A._Pielke) (meteorologist)
 * [Pielke, Roger A. Jr](https://en.wikipedia.org/wiki/Roger_A._Pielke_Jr.)
 * [Ridd, Peter](https://www.linkedin.com/in/peter-ridd-5ba3a98/) (marine physicist)
