@@ -43,6 +43,8 @@
   * [Roy Spencer - ICCC13 (Panel 1: Scientific Observations)](https://youtu.be/X1BAhfjH4g4) (July 25, 2019)
   * [What Do We Really Know About Global Warming](https://youtu.be/ExgKJpJyDXQ) (July 9, 2014)
   * [Senate Environment and Public Works committee hearing](https://youtu.be/Qzf6z-oHP8U) (July 22, 2008) 
+* [Wrightstone, Gregory](https://inconvenientfacts.xyz/about-the-author) (geologist, Expert Reviewer IPCC 6th Assessment Report (AR6))
+  * [What’s Fact & What’s Fiction in Climate Change Debate](https://youtu.be/SUtU1mGKCC8) (Published on September 22, 2019)
 
 More can be found at:
 * Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming)
