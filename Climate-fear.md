@@ -1,0 +1,1 @@
+* [Drug Inquiry: Fear of Climate Change is Destroying the Lives of Young People](https://wattsupwiththat.com/2019/09/27/drug-inquiry-fear-of-climate-change-is-destroying-the-lives-of-young-people/) (September 27, 2019)
