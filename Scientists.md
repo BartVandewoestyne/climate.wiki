@@ -47,6 +47,7 @@
   * [What’s Fact & What’s Fiction in Climate Change Debate](https://youtu.be/SUtU1mGKCC8) (Published on September 22, 2019)
 
 More can be found at:
+* Clintel's [European Climate Declaration](https://clintel.nl/wp-content/uploads/2019/09/ED-brochureversieNWA4.pdf) has a list of 500 scientists.
 * Wikipedia's [List of scientists who disagree with the scientific consensus on global warming](https://en.wikipedia.org/wiki/List_of_scientists_who_disagree_with_the_scientific_consensus_on_global_warming)
 * Skeptical Science's ['Climate misinformation by source' scientists](https://skepticalscience.com/misinformers.php)
 * A [YouTube video](https://youtu.be/4Ju4CgC6NqU) (TODO: check if this is list is indeed correct!)
