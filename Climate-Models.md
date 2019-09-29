@@ -14,6 +14,7 @@ There are some more at the [Community Surface Dynamics Modeling System (CSDMS) w
 * [Why models run hot: results from an irreducibly simple climate model](https://doi.org/10.1007/s11434-014-0699-2) (January, 2015)
 
 # Other publications
+* [A Climate Modeller Spills the Beans](https://quadrant.org.au/opinion/doomed-planet/2019/09/a-climate-modeller-spills-the-beans/) (September 23, 2019)
 * [The Tropical Skies: Falsifying climate alarm](https://www.thegwpf.org/climate-models-have-been-predicting-too-much-warming/) (May 23, 2019)
 * [Global Warming: Another Doomsday Climate Model Flunks A Math Test](https://www.investors.com/politics/editorials/global-warming-flawed-climate-model/) (November 15, 2018)
 
