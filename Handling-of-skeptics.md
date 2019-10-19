@@ -8,6 +8,8 @@
 * [Peter Ridd](https://www.researchgate.net/profile/Peter_Ridd) got fired by his university:
   * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd  
   * [Peter Ridd's Fight for Freedom of Speech on Climate Change](https://youtu.be/QbKa015q4cI) (March 18, 2019)
+* [Dr. Susan Crockford](https://business.financialpost.com/opinion/was-this-zoologist-punished-for-telling-school-kids-politically-incorrect-facts-about-polar-bears)(zoologist)  
+  See also [the article on her blog](https://polarbearscience.com/2019/10/16/uvic-bows-to-outside-pressure-and-rescinds-my-adjunct-professor-status/) about this.
 
 # People being heavily criticized or punished for having an opinion
 * [Aksel Winn-Nielsen](), former director of the U.N.'s World Meteorological Organization, was tarred by Bert Bolin, first head of the IPCC, as a tool of the coal industry for questioning climate alarmism.
@@ -15,7 +17,6 @@
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.  
   [The Skeptical Environmentalist Vindicated](http://cei.org/sites/default/files/Myron%20Ebell%20-%20The%20Skeptical%20Environmentalist%20Vindicated.pdf) (January/February 2004)
 * [Dr. Rex Fleming](http://rexfleming.com/) (formerly worked at NOAA)
-* [Dr. Susan Crockford](https://business.financialpost.com/opinion/was-this-zoologist-punished-for-telling-school-kids-politically-incorrect-facts-about-polar-bears)(zoologist)
 
 # Difficulties to get through peer review
 * Judith Curry once got the following [reviewer comment](https://judithcurry.com/2019/08/22/climate-change-whats-the-worst-case/) after submitting a paper:  
