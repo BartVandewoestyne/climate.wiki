@@ -15,6 +15,7 @@
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.  
   [The Skeptical Environmentalist Vindicated](http://cei.org/sites/default/files/Myron%20Ebell%20-%20The%20Skeptical%20Environmentalist%20Vindicated.pdf) (January/February 2004)
 * [Dr. Rex Fleming](http://rexfleming.com/) (formerly worked at NOAA)
+* [Dr. Susan Crockford](https://business.financialpost.com/opinion/was-this-zoologist-punished-for-telling-school-kids-politically-incorrect-facts-about-polar-bears)(zoologist)
 
 # Difficulties to get through peer review
 * Judith Curry once got the following [reviewer comment](https://judithcurry.com/2019/08/22/climate-change-whats-the-worst-case/) after submitting a paper:  
