@@ -8,7 +8,7 @@
 * [Peter Ridd](https://www.researchgate.net/profile/Peter_Ridd) got fired by his university:
   * https://www.heartland.org/multimedia/podcasts/fired-for-telling-the-truth-about-climate-alarmism-guest-peter-ridd  
   * [Peter Ridd's Fight for Freedom of Speech on Climate Change](https://youtu.be/QbKa015q4cI) (March 18, 2019)
-* [Dr. Susan Crockford](https://business.financialpost.com/opinion/was-this-zoologist-punished-for-telling-school-kids-politically-incorrect-facts-about-polar-bears)(zoologist)  
+* [Dr. Susan Crockford](https://business.financialpost.com/opinion/was-this-zoologist-punished-for-telling-school-kids-politically-incorrect-facts-about-polar-bears) (zoologist)  
   See also [the article on her blog](https://polarbearscience.com/2019/10/16/uvic-bows-to-outside-pressure-and-rescinds-my-adjunct-professor-status/) about this.
 
 # People being heavily criticized or punished for having an opinion
