@@ -24,5 +24,5 @@ More general criticism:
 * Nils-Axel Mörner (ex-IPCC chairman for the committee on sea level changes and expert reviewer of the sea level chapter) on June 18, 2019 in this [interview on YouTube](https://youtu.be/8xKWtVMGW18?t=568) 
 
 * Donna Laframboise's:  
-** [The Delinquent Teenager Who Was Mistaken for the World's Top Climate Expert](https://nofrakkingconsensus.com/my-book/)  
-** [50 to 1 Project - Donna Laframboise Interview](https://youtu.be/U5weFQYBL5w)
+[The Delinquent Teenager Who Was Mistaken for the World's Top Climate Expert](https://nofrakkingconsensus.com/my-book/)  
+[50 to 1 Project - Donna Laframboise Interview](https://youtu.be/U5weFQYBL5w)
