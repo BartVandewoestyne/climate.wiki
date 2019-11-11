@@ -22,3 +22,7 @@ More general criticism:
 > En met name het review process van het IPCC moet opengegooid worden.  Het review proces is nu zo gesloten... het is zo dat als jij als reviewer van IPCC een commentaar indient, dan kunnen de auteurs... die kunnen zeggen 'rejected', 'afgewezen', commentaar is afgewezen.  En dus de critici die voelen zich niet meer uitgenodigd, niet meer geroepen, om dat proces in te gaan, omdat ze weten dat ze afgewezen zullen worden.  Dus ik wil dat het hele IPCC proces wordt opengebroken en dat sceptici (ik geef ook een voorbeeld in mijn boek) zullen ook toe moeten treden tot de Lead Authors van de hoofdstukken, en die moeten het gewoon met elkaar, binnen het IPCC, moeten ze het gaan uitvechten.  Maar dat is, op dit moment is dat nog, voor het vijfde rapport gaat dat in ieder geval niet gebeuren.  En ik ben heel benieuwd of het IPCC na het vijfde rapport wel die slag kan maken.
 
 * Nils-Axel Mörner (ex-IPCC chairman for the committee on sea level changes and expert reviewer of the sea level chapter) on June 18, 2019 in this [interview on YouTube](https://youtu.be/8xKWtVMGW18?t=568) 
+
+* Donna Laframboise's:
+** [The Delinquent Teenager Who Was Mistaken for the World's Top Climate Expert](https://nofrakkingconsensus.com/my-book/)
+** [50 to 1 Project - Donna Laframboise Interview](https://youtu.be/U5weFQYBL5w)
