@@ -26,3 +26,5 @@ More general criticism:
 * [Donna Laframboise](https://nofrakkingconsensus.com/about-donna/)'s criticism:  
 [The Delinquent Teenager Who Was Mistaken for the World's Top Climate Expert](https://nofrakkingconsensus.com/my-book/)  
 [50 to 1 Project - Donna Laframboise Interview](https://youtu.be/U5weFQYBL5w)
+
+* [Jan Jacobs]' ('IPCC ontmaskerd')[https://doorbraak.be/ipcc-ontmaskerd/] article.
