@@ -7,6 +7,9 @@ The process of becoming an 'Expert Reviewer' seems rather easy:
 > Expert Reviewers must provide a self-declaration of expertise. No further qualifications, or publishing
 record, are required.
 
+* Quoting https://twitter.com/amra_dorjbayar/status/1189968401487335424:
+> Vanaf nu ben ik officieel “IPCC EXPERT REVIEWER”. Voor de duidelijkheid, ik heb geen expertise in klimaatwetenschap. Maar omdat sommigen deze titel misbruiken om desinformatie te verspreiden over het klimaat, heb ik even uitgetest of iedereen dat kon worden.
+
 More general criticism:
 
 * John Cristy on May 6, 2019 in [Putting Climate Change Claims to the Test](https://youtu.be/I8hdE3eZ6vs?t=1109) at 18:29:
