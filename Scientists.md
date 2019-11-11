@@ -22,6 +22,7 @@
 * [Furfari, Samuele](https://www.linkedin.com/in/samuelefurfari/) (Professor at the Free University of Brussels)
 * [Happer, William](https://en.wikipedia.org/wiki/William_Happer) (physicist, Princeton University)  
   * [Conversations That Matter - William Happer](https://youtu.be/U-9UlF8hkhs) (July 27, 2015)
+  * [William Happer interview on CNBC](https://youtu.be/2Lye5liWuZw) (probably May 2013, but published on YouTube on January 17, 2014)
 * [Koonin, Steven E.](https://cusp.nyu.edu/profiles/steve-koonin/) (theoretical physicist, PhD from MIT)
 * [Lindzen, Richard](https://en.wikipedia.org/wiki/Richard_Lindzen) (atmospheric physicist, MIT and ex-IPCC)  
   * [GWPF Lecture - Global Warming For The Two Cultures](https://youtu.be/X2q9BT2LIUA) (October 8, 2018)
