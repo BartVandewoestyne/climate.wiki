@@ -17,6 +17,7 @@
 * [Bjørn Lomborg](https://en.wikipedia.org/wiki/Bj%C3%B8rn_Lomborg) was formally accused of scientific dishonesty by a group of environmental scientists.  
   [The Skeptical Environmentalist Vindicated](http://cei.org/sites/default/files/Myron%20Ebell%20-%20The%20Skeptical%20Environmentalist%20Vindicated.pdf) (January/February 2004)
 * [Dr. Rex Fleming](http://rexfleming.com/) (formerly worked at NOAA)
+* Ingrid Pira, politician for the Belgian green political party, [tweeted](https://twitter.com/Samira_Tarras/status/1205180967217967106) "Het wordt stilaan tijd dat #klimaatontkenning een misdrijf wordt" (translated to English: "It is about time that #climate_denial becomes a crime.").  Later, she withdrew that tweet by [tweeting](https://twitter.com/IngridPira1/status/1205098296202670080) "Heb zojuist mijn tweet rond klimaatontkenning verwijderd.  Was te kort door de bocht." (English: "Just removed my tweet about climate denial. Was too bluntly.")
 
 # Difficulties to get through peer review
 * Judith Curry once got the following [reviewer comment](https://judithcurry.com/2019/08/22/climate-change-whats-the-worst-case/) after submitting a paper:  
