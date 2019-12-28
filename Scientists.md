@@ -1,5 +1,7 @@
 * [Ball, Tim](https://drtimball.ca/) (retired professor, PhD in Geography with a specific focus on historical climatology)
   * [The Climate, Science Based on Evidence](https://archive.org/details/TimBallTheDeliberateCorruptionOfClimateScience) (May 30, 2014)
+* [Begemann, Ton](https://www.linkedin.com/in/simon-begemann-3694355) (retired professor, physicist)
+  * [Prof. Begemann gelooft niet dat er een klimaatcrisis is](https://youtu.be/BvqT1e_XNyE) (published on YouTube on October 12, 2009)
 * [Christy, John](https://www.nsstc.uah.edu/users/john.christy/) (climate scientist)
   * [Putting Climate Change Claims to the Test](https://youtu.be/I8hdE3eZ6vs) (May 6th, 2019)  
   * [The Science and Politics of Climate Change](https://youtu.be/EvO7bBuTRno) (October, 2015)
